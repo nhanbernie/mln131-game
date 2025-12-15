@@ -193,7 +193,7 @@ export function FamilyTowerDefenseGame() {
       hp: info.hp * hpMultiplier * (isElite ? ELITE_HP_MULTIPLIER : 1),
       maxHp: info.hp * hpMultiplier * (isElite ? ELITE_HP_MULTIPLIER : 1),
       speed: info.speed * speedMultiplier,
-      damage: info.damage * (1 + (currentWave - 1) * 0.2) * (isElite ? ELITE_DAMAGE_MULTIPLIER : 1),
+      damage: info.damage * (1 + (currentWave - 1) * 0.15) * (isElite ? ELITE_DAMAGE_MULTIPLIER : 1),
       animFrame: 0,
       affectedRows: [row],
       isElite,
@@ -205,7 +205,7 @@ export function FamilyTowerDefenseGame() {
   const spawnBoss = useCallback(() => {
     const row = Math.floor(GRID_ROWS / 2)
 
-    const bossHpMultiplier = Math.pow(3, currentWave - 1)
+    const bossHpMultiplier = Math.pow(5, currentWave - 1)
     const speedMultiplier = Math.pow(1.1, currentWave - 1)
 
     const boss: Enemy = {
@@ -217,7 +217,7 @@ export function FamilyTowerDefenseGame() {
       hp: BOSS_INFO.hp * bossHpMultiplier,
       maxHp: BOSS_INFO.hp * bossHpMultiplier,
       speed: BOSS_INFO.speed * speedMultiplier,
-      damage: BOSS_INFO.damage * (1 + (currentWave - 1) * 0.3),
+      damage: BOSS_INFO.damage * (1 + (currentWave - 1) * 0.15),
       animFrame: 0,
       isBoss: true,
       attackCooldown: 0,
@@ -273,7 +273,7 @@ export function FamilyTowerDefenseGame() {
       return () => clearInterval(timerInterval)
     }
 
-    const spawnInterval = Math.max(800 - currentWave * 50, 300)
+    const spawnInterval = Math.max(500 - currentWave * 30, 200)
     if (!bossSpawned && now - lastSpawnTime.current > spawnInterval) {
       spawnEnemy()
       lastSpawnTime.current = now
