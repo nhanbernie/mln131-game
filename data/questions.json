@@ -1,0 +1,1738 @@
+[
+  {
+    "id": 1,
+    "content": "Quan hệ nào được coi là quan hệ cơ bản nhất trong gia đình?",
+    "options": [
+      "A. Quan hệ hôn nhân",
+      "B. Quan hệ hôn nhân và huyết thống",
+      "C. Quan hệ quần tụ trong một không gian sinh tồn",
+      "D. Quan hệ nuôi dưỡng"
+    ],
+    "correct_answer": "B"
+  },
+  {
+    "id": 2,
+    "content": "Chức năng nào được coi là chức năng cơ bản và riêng có của gia đình?",
+    "options": [
+      "A. Tái sản xuất ra con người",
+      "B. Tổ chức đời sống gia đình",
+      "C. Giáo dục gia đình",
+      "D. Thoả mãn tâm sinh lý"
+    ],
+    "correct_answer": "A"
+  },
+  {
+    "id": 3,
+    "content": "Điều kiện và tiền đề kinh tế - xã hội để xây dựng gia đình trong chủ nghĩa xã hội là gì?",
+    "options": [
+      "A. Xoá bỏ chế độ tư hữu, xác lập chế độ công hữu về tư liệu sản xuất",
+      "B. Phát triển kinh tế - xã hội",
+      "C. Nhà nước xã hội chủ nghĩa ban hành và thực hiện luật Hôn nhân và nâng cao trình độ văn hoá và dân trí cho mọi người dân",
+      "D. Cả a, b và c"
+    ],
+    "correct_answer": "D"
+  },
+  {
+    "id": 4,
+    "content": "Hôn nhân tự nguyện, tiến bộ là hôn nhân được xây dựng chủ yếu dựa trên cơ sở nào?",
+    "options": [
+      "A. Quyền tự do kết hôn và lý hôn",
+      "B. Tình yêu chân chính",
+      "C. Tình cảm nam - nữ",
+      "D. Kinh tế - xã hội xã hội chủ nghĩa"
+    ],
+    "correct_answer": "B"
+  },
+  {
+    "id": 5,
+    "content": "Nội dung cơ bản và trực tiếp để xây dựng gia đình ở Việt Nam hiện nay là gì?",
+    "options": [
+      "A. Phát triển kinh tế - xã hội",
+      "B. Nâng cao trình độ dân trí cho nhân dân lao động",
+      "C. Xây dựng gia đình no ấm, bình đẳng, tiến bộ và hạnh phúc",
+      "D. Giải phóng người phụ nữ"
+    ],
+    "correct_answer": "C"
+  },
+  {
+    "id": 6,
+    "content": "Chủ nghĩa Mác - Lênin quan niệm về con người như thế nào?",
+    "options": [
+      "A. Là thực thể tự nhiên",
+      "B. Là thực thể xã hội",
+      "C. Là chủ thể cải tạo hoàn cảnh",
+      "D. Cả a, b và c"
+    ],
+    "correct_answer": "D"
+  },
+  {
+    "id": 7,
+    "content": "Con người phát triển và hoàn thiện mình chủ yếu dựa trên yếu tố nào?",
+    "options": ["A. Phát triển kinh tế - xã hội", "B. Lao động sản xuất", "C. Đấu tranh giai cấp", "D. Cả ba đều sai"],
+    "correct_answer": "B"
+  },
+  {
+    "id": 8,
+    "content": "Con người xã hội chủ nghĩa bao gồm những con người từ xã hội nào?",
+    "options": [
+      "A. Từ xã hội tư bản",
+      "B. Trong xã hội xã hội chủ nghĩa",
+      "C. Cả trong xã hội tư bản chủ nghĩa và xã hội xã hội chủ nghĩa",
+      "D. Từ xã hội cũ để lại và sinh ra trong xã hội mới"
+    ],
+    "correct_answer": "D"
+  },
+  {
+    "id": 9,
+    "content": "Khi nói tới nguồn lực con người là nói tới cái gì?",
+    "options": [
+      "A. Là chủ thể hoạt động sáng tạo tham gia cải tạo tự nhiên, làm biến đổi xã hội",
+      "B. Là nói tới số lượng",
+      "C. Là nói tới chất lượng",
+      "D. Cả a, b và c"
+    ],
+    "correct_answer": "D"
+  },
+  {
+    "id": 10,
+    "content": "Yếu tố nào có tác động trực tiếp để phát huy nguồn lực con người?",
+    "options": [
+      "A. Phát triển kinh tế - xã hội",
+      "B. Giáo dục chủ nghĩa Mác - Lênin",
+      "C. Giáo dục về đạo đức, lối sống",
+      "D. Giải quyết việc làm"
+    ],
+    "correct_answer": "A"
+  },
+  {
+    "id": 11,
+    "content": "Hôn nhân tiến bộ dựa trên cơ sở nào?",
+    "options": ["A. Tình yêu", "B. Tự nguyện", "C. Hôn nhân 1 vợ 1 chồng", "D. Cả a, b và c"],
+    "correct_answer": "D"
+  },
+  {
+    "id": 12,
+    "content": "Khi nói tới nguồn lực con người là nói tới cái gì?",
+    "options": [
+      "A. Là chủ thể hoạt động sáng tạo tham gia cải tạo tự nhiên, làm biến đổi xã hội",
+      "B. Là nói tới số lượng",
+      "C. Là nói tới chất lượng",
+      "D. Cả a, b và c"
+    ],
+    "correct_answer": "D"
+  },
+  {
+    "id": 13,
+    "content": "Một trong những vai trò của gia đình",
+    "options": [
+      "A. Gia đình là cội nguồn của nhân cách",
+      "B. Gia đình là nơi nuôi dưỡng tình cảm và lý trí",
+      "C. Gia đình là tế bào của xã hội",
+      "D. Tất cả các câu đều đúng"
+    ],
+    "correct_answer": "C"
+  },
+  {
+    "id": 14,
+    "content": "Năm nào được chọn là năm gia đình Việt Nam?",
+    "options": ["A. 2011", "B. 2012", "C. 2013", "D. 2014"],
+    "correct_answer": "A"
+  },
+  {
+    "id": 15,
+    "content": "Năm nào được chọn là năm \"Quốc tế về gia đình\"?",
+    "options": ["A. 1994", "B. 2000", "C. 2004", "D. 2010"],
+    "correct_answer": "A"
+  },
+  {
+    "id": 16,
+    "content": "Chức năng nào được coi là chức năng cơ bản, đặc thù và riêng có của gia đình?",
+    "options": [
+      "A. Tái sản xuất ra con người",
+      "B. Tổ chức đời sống gia đình",
+      "C. Giáo dục gia đình",
+      "D. Thỏa mãn tâm sinh lý"
+    ],
+    "correct_answer": "A"
+  },
+  {
+    "id": 17,
+    "content": "Điều kiện và tiền đề kinh tế - xã hội để xây dựng gia đình trong chủ nghĩa xã hội là gì?",
+    "options": [
+      "A. Xóa bỏ chế độ tư hữu, xác lập chế độ công hữu về tư liệu sản xuất",
+      "B. Phát triển kinh tế - xã hội",
+      "C. Nhà nước XHCN ban hành và thực hiện luật Hôn nhân và nâng cao trình độ văn hóa và dân trí cho người dân",
+      "D. Cả a,b và c"
+    ],
+    "correct_answer": "D"
+  },
+  {
+    "id": 18,
+    "content": "Quan hệ nào là cơ sở, nền tảng hình thành nên các mối quan hệ khác trong gia đình?",
+    "options": [
+      "A. Quan hệ hôn nhân",
+      "B. Quan hệ huyết thống",
+      "C. Quan hệ quần tụ trong một không gian sinh tồn",
+      "D. Quan hệ nuôi dưỡng"
+    ],
+    "correct_answer": "A"
+  },
+  {
+    "id": 19,
+    "content": "Tác phẩm \"Nguồn gốc của gia đình, của chế độ tư hữu và của Nhà nước\" là của ai?",
+    "options": ["A. C.Mác", "B. Ph.Ăngghen", "C. Lênin", "D. Hồ Chí Minh"],
+    "correct_answer": "B"
+  },
+  {
+    "id": 20,
+    "content": "Hôn nhân tự nguyện, tiến bộ là hôn nhân được xây dựng chủ yếu dựa trên cơ sở nào?",
+    "options": [
+      "A. Quyền tự do kết hôn và ly hôn",
+      "B. Tình yêu chân chính",
+      "C. Tình cảm nam - nữ",
+      "D. Kinh tế - xã hội XHCN"
+    ],
+    "correct_answer": "A"
+  },
+  {
+    "id": 21,
+    "content": "Nội dung cơ bản và trực tiếp để xây dựng gia đình ở Việt Nam hiện nay là gì?",
+    "options": [
+      "A. Phát triển kinh tế - xã hội",
+      "B. Nâng cao trình độ dân trí cho nhân dân lao động",
+      "C. Xây dựng gia đình no ấm, bình đẳng, tiến bộ và hạnh phúc",
+      "D. Giải phóng phụ nữ"
+    ],
+    "correct_answer": "C"
+  },
+  {
+    "id": 22,
+    "content": "Điền từ còn thiếu vào chỗ trống: \"Gia đình là một hình thức cộng đồng xã hội ........., được hình thành, duy trì và củng cố chủ yếu dựa trên cơ sở hôn nhân và huyết thống và quan hệ nuôi dưỡng, cùng với những quy định về quyền và nghĩa vụ của các thành viên trong gia đình\"",
+    "options": ["A. Đặc biệt", "B. Rất đặc biệt", "C. Có một không hai", "D. Đơn nhất"],
+    "correct_answer": "A"
+  },
+  {
+    "id": 23,
+    "content": "Vị trí của gia đình trong xã hội là:",
+    "options": [
+      "A. Gia đình là tế bào của xã hội",
+      "B. Gia đình là tổ ấm, mang lại các giá trị hạnh phúc, sự hài hòa trong đời sống cá nhân của mỗi thành viên",
+      "C. Gia đình là cầu nối giữa cá nhân với xã hội",
+      "D. Cả a,b và c"
+    ],
+    "correct_answer": "D"
+  },
+  {
+    "id": 24,
+    "content": "Chức năng cơ bản của gia đình là:",
+    "options": [
+      "A. Chức năng tái sản xuất ra con người",
+      "B. Chức năng nuôi dưỡng, giáo dục",
+      "C. Chức năng kinh tế và tổ chức tiêu dùng",
+      "D. Chức năng thỏa mãn nhu cầu tâm sinh lý, duy trì tình cảm gia đình",
+      "E. Cả a,b,c và d"
+    ],
+    "correct_answer": "E"
+  },
+  {
+    "id": 25,
+    "content": "Nhận định sau là đúng hay sai: \"Gia đình là đơn vị duy nhất tham gia vào quá trình sản xuất và tái sản xuất ra sức lao động cho xã hội\"",
+    "options": ["A. Đúng", "B. Sai"],
+    "correct_answer": "A"
+  },
+  {
+    "id": 26,
+    "content": "Chức năng nào của gia đình có ảnh hưởng lâu dài và toàn diện đến cuộc đời của mỗi thành viên trong gia đình?",
+    "options": [
+      "A. Chức năng tái sản xuất ra con người",
+      "B. Chức năng nuôi dưỡng, giáo dục",
+      "C. Chức năng kinh tế và tổ chức tiêu dùng",
+      "D. Chức năng thỏa mãn nhu cầu tâm sinh lý, duy trì tình cảm gia đình"
+    ],
+    "correct_answer": "B"
+  },
+  {
+    "id": 27,
+    "content": "Nhận định này là đúng hay sai: \"Cốt lõi của cơ sở kinh tế - xã hội để xây dựng gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội là sự phát triển của lực lượng sản xuất và tương ứng trình độ của LLSX là quan hệ sản xuất mới, xã hội chủ nghĩa. Cốt lõi của quan hệ sản xuất mới ấy là chế độ sở hữu xã hội chủ nghĩa đối với tư liệu sản xuất\"",
+    "options": ["A. Đúng", "B. Sai"],
+    "correct_answer": "A"
+  },
+  {
+    "id": 28,
+    "content": "Cơ sở chính trị - xã hội để xây dựng gia đình trong chủ nghĩa xã hội là gì?",
+    "options": [
+      "A. Thiết lập chính quyền nhà nước của giai cấp công nhân và nhân dân lao động, nhà nước xã hội chủ nghĩa.",
+      "B. Thiết lập chế độ công hữu về TLSX.",
+      "C. Xây dựng văn hóa XHCN.",
+      "D. Cả a,b và c."
+    ],
+    "correct_answer": "A"
+  },
+  {
+    "id": 29,
+    "content": "Cơ sở văn hóa để xây dựng gia đình trong chủ nghĩa xã hội là gì?",
+    "options": [
+      "A. Giá trị văn hóa được xây dựng trên nền tảng hệ tư tưởng chính trị của giai cấp công nhân.",
+      "B. Thiết lập chính quyền nhà nước của giai cấp công nhân và nhân dân lao động, nhà nước xã hội chủ nghĩa.",
+      "C. Thiết lập chế độ công hữu về TLSX.",
+      "D. Cả a,b và c."
+    ],
+    "correct_answer": "A"
+  },
+  {
+    "id": 30,
+    "content": "Chế độ hôn nhân tiến bộ là chế độ hôn nhân:",
+    "options": [
+      "A. Hôn nhân tự nguyện",
+      "B. Một vợ một chồng, vợ chồng bình đẳng",
+      "C. Hôn nhân được đảm bảo về pháp lý",
+      "D. Cả a,b và c."
+    ],
+    "correct_answer": "D"
+  },
+  {
+    "id": 31,
+    "content": "Gia đình tập thể tồn tại trong chế độ xã hội nào?",
+    "options": ["A. Nguyên thủy", "B. Chiếm hữu nô lệ", "C. Phong kiến", "D. Tư bản chủ nghĩa"],
+    "correct_answer": "A"
+  },
+  {
+    "id": 32,
+    "content": "Gia đình tập thể gồm các kiểu gia đình nào?",
+    "options": ["A. Gia đình huyết tộc", "B. Gia định bạn thân", "C. Gia đình cặp đôi", "D. Cả A, B, C"],
+    "correct_answer": "D"
+  },
+  {
+    "id": 33,
+    "content": "Gia đình cá thể bắt đầu xuất hiện trong xã hội nào?",
+    "options": ["A. Nguyên thủy", "B. Chiếm hữu nô lệ", "C. Phong kiến", "D. Tư bản chủ nghĩa"],
+    "correct_answer": "B"
+  },
+  {
+    "id": 34,
+    "content": "Điền từ thích hợp vào (...): Theo Hồ Chí Minh, \"Nếu không giải phóng (...) là xây dựng chủ nghĩa xã hội chỉ một nửa\".",
+    "options": ["A. Phụ nữ", "B. Đàn ông", "C. Con người", "D. Cá nhân"],
+    "correct_answer": "A"
+  },
+  {
+    "id": 35,
+    "content": "Chỉ ra luận điểm đúng về gia đình?",
+    "options": [
+      "A. Gia đình là một cộng đồng xã hội đặc biệt, tồn tại lâu dài trong lịch sử xã hội.",
+      "B. Gia đình là một cộng đồng xã hội đặc biệt, chỉ tồn tại trong một giai đoạn lịch sử nhất định.",
+      "C. Gia đình là một tổ chức trong hệ thống chính trị cơ sở.",
+      "D. Gia đình là cầu nối giữa các bộ phận trong hệ thống chính trị cơ sở."
+    ],
+    "correct_answer": "A"
+  },
+  {
+    "id": 36,
+    "content": "Cơ sở hình thành nên gia đình là gì?",
+    "options": ["A. Quan hệ hôn nhân.", "B. Quan hệ văn hóa.", "C. Quan hệ chính trị.", "D. Quan hệ xã hội."],
+    "correct_answer": "A"
+  },
+  {
+    "id": 37,
+    "content": "Điền vào chỗ trống (...) để hoàn thiện luận điểm của Chủ tịch Hồ Chí Minh: \"Nhiều gia đình cộng lại mới thành xã hội, xã hội tốt thì gia đình càng tốt, gia đình tốt thì xã hội mới tốt. Hạt nhân của xã hội là (...)\".",
+    "options": ["A. Gia đình.", "B. Cộng đồng.", "C. Cơ sở.", "D. Nhân dân."],
+    "correct_answer": "A"
+  },
+  {
+    "id": 38,
+    "content": "Đặc trưng của cộng đồng gia đình là gì?",
+    "options": ["A. Yếu tố tình cảm.", "B. Yếu tố tâm lý.", "C. Yếu tố kinh tế.", "D. Yếu tố chính trị."],
+    "correct_answer": "A"
+  },
+  {
+    "id": 39,
+    "content": "Yếu tố nào quyết định nhất đến sự ra đời gia đình một vợ một chồng?",
+    "options": [
+      "A. Chế độ tư hữu về tư liệu sản xuất.",
+      "B. Chế độ hôn nhân tiến bộ.",
+      "C. Nhu cầu phát triển của sản xuất hàng hóa.",
+      "D. Nhu cầu phát triển của sản xuất tự cấp, tự túc."
+    ],
+    "correct_answer": "A"
+  },
+  {
+    "id": 40,
+    "content": "Đặc điểm của hình thức gia đình tập thể là gì?",
+    "options": ["A. Chế độ mẫu hệ.", "B. Chế độ phụ hệ.", "C. Chế độ tư hữu.", "D. Chế độ bóc lột."],
+    "correct_answer": "A"
+  },
+  {
+    "id": 41,
+    "content": "Yếu tố nào quyết định nhất đến sự thay thế các hình thức gia đình trong lịch sử?",
+    "options": ["A. Yếu tố kinh tế.", "B. Yếu tố chính trị.", "C. Yếu tố văn hóa.", "D. Yếu tố tâm linh."],
+    "correct_answer": "A"
+  },
+  {
+    "id": 42,
+    "content": "Chức năng nào là đặc thù của gia đình?",
+    "options": [
+      "A. Chức năng tái sản xuất ra con người.",
+      "B. Chức năng giáo dục và xã hội hóa.",
+      "C. Chức năng đối nội.",
+      "D. Chức năng đối ngoại."
+    ],
+    "correct_answer": "A"
+  },
+  {
+    "id": 43,
+    "content": "Luận điểm: \"Gia đình là tế bào của xã hội\" được hiểu như thế nào?",
+    "options": [
+      "A. Gia đình quyết định sự tồn tại, vận động và phát triển của xã hội.",
+      "B. Gia đình quyết định đến quan hệ giai cấp và đấu tranh giai cấp.",
+      "C. Gia đình quyết định đến quan hệ bình đẳng, công bằng trong xã hội.",
+      "D. Gia đình quyết định đến sự giàu có của xã hội."
+    ],
+    "correct_answer": "A"
+  },
+  {
+    "id": 44,
+    "content": "Cơ sở kinh tế để xây dựng gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội là gì?",
+    "options": [
+      "A. Chế độ sở hữu xã hội đối với tư liệu sản xuất.",
+      "B. Chế độ sở hữu tư nhân đối với tư liệu sản xuất.",
+      "C. Sản xuất hàng hóa.",
+      "D. Sản xuất tự cấp, tự túc."
+    ],
+    "correct_answer": "A"
+  },
+  {
+    "id": 45,
+    "content": "Đặc thù riêng có trong chức năng kinh tế của gia đình là gì?",
+    "options": [
+      "A. Gia đình là chủ thể sản xuất và tái sản xuất ra sức lao động.",
+      "B. Gia đình là chủ thể sản xuất ra tư liệu sản xuất.",
+      "C. Gia đình là chủ thể quản lý sản xuất.",
+      "D. Gia đình là chủ thể phân phối."
+    ],
+    "correct_answer": "A"
+  },
+  {
+    "id": 46,
+    "content": "Đặc thù riêng có trong chức năng giáo dục của gia đình là gì?",
+    "options": [
+      "A. Gia đình là môi trường giáo dục đầu tiên và kéo dài suốt đời đối với mỗi cá nhân.",
+      "B. Gia đình là môi trường giáo dục thường xuyên đối với mỗi cá nhân.",
+      "C. Gia đình là môi trường giáo dục đạo đức hiệu quả đối với mỗi cá nhân.",
+      "D. Gia đình là môi trường giáo dục lối sống hiệu quả đối với mỗi cá nhân."
+    ],
+    "correct_answer": "A"
+  },
+  {
+    "id": 47,
+    "content": "Bình đẳng trong quan hệ gia đình phụ thuộc vào yếu tố nào sau đây?",
+    "options": [
+      "A. Xóa bỏ chế độ tư hữu về tư liệu sản xuất.",
+      "B. Xóa bỏ chế độ công hữu nguyên thủy.",
+      "C. Xóa bỏ chế độ tư hữu phong kiến.",
+      "D. Xóa bỏ chế độ tư hữu tư bản chủ nghĩa."
+    ],
+    "correct_answer": "A"
+  },
+  {
+    "id": 48,
+    "content": "Chế độ hôn nhân tiến bộ được hiểu là gì?",
+    "options": [
+      "A. Là hôn nhân dựa trên cơ sở tiến bộ của khoa học và công nghệ hiện đại.",
+      "B. Là hôn nhân dựa trên cơ sở phát triển của lực lượng sản xuất.",
+      "C. Là hôn nhân dựa trên cơ sở tự nguyện giữa nam và nữ.",
+      "D. Là hôn nhân dựa trên cơ sở của nền đại công nghiệp"
+    ],
+    "correct_answer": "C"
+  },
+  {
+    "id": 49,
+    "content": "Trong nền sản xuất hiện đại, quy mô gia đình Việt Nam có xu hướng như thế nào?",
+    "options": ["A. Mở rộng.", "B. Thu nhỏ.", "C. Hiện đại hóa.", "D. Tri thức hóa."],
+    "correct_answer": "B"
+  },
+  {
+    "id": 50,
+    "content": "Điểm mới của chức năng tái sản xuất ra con người trong điều kiện cách mạng khoa học và công nghệ hiện nay là gì?",
+    "options": [
+      "A. Chủ động hơn.",
+      "B. Bị động hơn.",
+      "C. Bị chi phối bởi nhu cầu tự thân của gia đình, dòng họ.",
+      "D. Bị chi phối bởi nhu cầu của xã hội về đội ngũ trí thức."
+    ],
+    "correct_answer": "A"
+  },
+  {
+    "id": 51,
+    "content": "Điền vào chỗ trống (...) để hoàn thành mục tiêu xây dựng gia đình Việt Nam được nêu trong \"Chiến lược phát triển gia đình Việt Nam đến năm 2020, tầm nhìn 2030\". \"Xây dựng gia đình Việt Nam no ấm, (...), hạnh phúc, thực sự là tổ ấm của mỗi người, là tế bào lành mạnh của xã hội\".",
+    "options": ["A. Tiến bộ.", "B. Bền vững.", "C. Bình đẳng.", "D. Công bằng."],
+    "correct_answer": "A"
+  },
+  {
+    "id": 52,
+    "content": "Thông điệp mới trong chức năng tái sản xuất ra con người ở Việt Nam những năm 20 của thế kỷ XXI là gì?",
+    "options": [
+      "A. Mỗi gia đình chỉ nên có 1 con.",
+      "B. Mỗi gia đình chỉ nên có từ 1 đến 2 con.",
+      "C. Mỗi gia đình nên sinh đủ 2 con.",
+      "D. Mỗi gia đình nên sinh con theo ý muốn"
+    ],
+    "correct_answer": "C"
+  },
+  {
+    "id": 53,
+    "content": "Điền vào chỗ trống (...) để hoàn thiện luận điểm của Chủ tịch Hồ Chí Minh: \"Nếu không (...) là xây dựng chủ nghĩa xã hội chỉ một nửa\" .",
+    "options": [
+      "A. Giải phóng giai cấp.",
+      "B. Giải phóng dân tộc.",
+      "C. Giải phóng con người.",
+      "D. Giải phóng phụ nữ."
+    ],
+    "correct_answer": "D"
+  },
+  {
+    "id": 54,
+    "content": "Điền vào chỗ trống (...) để hoàn thiện luận điểm của Ph. Ăngghen: \"Nếu chỉ riêng hôn nhân dựa trên cơ sở (...) mới là hợp đạo đức thì cũng chỉ riêng hôn nhân trong đó (...) được duy trì, mới là hợp đạo đức mà thôi\".",
+    "options": [
+      "A. Tình yêu... tình yêu.",
+      "B. Sự tự nguyện.., sự tự nguyện.",
+      "C. Sự binh đăng... sự bình đẳng.",
+      "D. Sự công bằng... sự công bằng."
+    ],
+    "correct_answer": "A"
+  },
+  {
+    "id": 55,
+    "content": "Chọn phương án đúng nhất. Gia đình là một hình thức cộng đồng đặc biệt, bao gồm các mối quan hệ cơ bản nào?",
+    "options": [
+      "A. Quan hệ hôn nhân và quan hệ huyết thống",
+      "B. Quan hệ hôn nhân và quan hệ giáo dục",
+      "C. Quan hệ nuôi dưỡng và quan hệ giáo dục",
+      "D. Quan hệ huyết thống và quan hệ giáo dục"
+    ],
+    "correct_answer": "A"
+  },
+  {
+    "id": 56,
+    "content": "Xã hội loài người đã trải qua các hình thức cộng đồng gia đình nào?",
+    "options": ["A. Gia đình huyết tộc", "B. Gia đình đối ngẫu", "C. Gia đình một vợ một chồng", "D. Cả A, B, C"],
+    "correct_answer": "D"
+  },
+  {
+    "id": 57,
+    "content": "Chỉ ra luận điểm đúng về gia đình?",
+    "options": [
+      "A. Gia đình là một cộng đồng xã hội đặc biệt, tồn tại lâu dài trong lịch sử xã hội.",
+      "B. Gia đình là một cộng đồng xã hội đặc biệt, chỉ tồn tại trong một giai đoạn lịch sử nhất định.",
+      "C. Gia đình là một tổ chức trong hệ thống chính trị cơ sở.",
+      "D. Gia đình là cầu nối giữa các bộ phận trong hệ thống chính trị cơ sở."
+    ],
+    "correct_answer": "A"
+  },
+  {
+    "id": 58,
+    "content": "Theo quan điểm của Đảng ta, quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa, tức là bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa. Điều đó có nghĩa là gì?",
+    "options": [
+      "A. Trong thời kỳ quá độ không xóa bỏ quan hệ sản xuất tư bản chủ nghĩa mà chỉ xóa bỏ nhà nước tư bản chủ nghĩa",
+      "B. Trong thời kỳ quá độ cần xóa bỏ hoàn toàn quan hệ sản xuất và nhà nước tư bản chủ nghĩa",
+      "C. Trong thời kỳ quá độ còn nhiều hình thức sở hữu, nhiều thành phần kinh tế",
+      "D. Trong thời kỳ quá độ còn một hình thức sở hữu, nhiều thành phần kinh tế"
+    ],
+    "correct_answer": "C"
+  },
+  {
+    "id": 59,
+    "content": "Theo quan điểm của Đảng ta, trong thời kỳ quá độ lên chủ nghĩa xã hội còn tồn tại nhiều thành phần kinh tế. Trong đó thành phần kinh tế nào giữ vai trò chủ đạo?",
+    "options": [
+      "A. Kinh tế tư nhân tư bản chủ nghĩa",
+      "B. Kinh tế tư bản nhà nước",
+      "C. Kinh tế nhà nước",
+      "D. Kinh tế hợp tác xã"
+    ],
+    "correct_answer": "C"
+  },
+  {
+    "id": 60,
+    "content": "Theo quan điểm của Đảng ta, trong thời kỳ quá độ lên chủ nghĩa xã hội còn nhiều hình thức phân phối, Trong đó hình thức phân phối nào giữ vai trò chủ đạo?",
+    "options": [
+      "A. Phân phối theo lao động",
+      "B. Phân phối theo mức độ đóng góp và quĩ phúc lợi xã hội",
+      "C. Phân phối theo lao động, phân phối theo mức độ đóng góp và quĩ phúc lợi xã hội",
+      "D. Phân phối bình quân"
+    ],
+    "correct_answer": "A"
+  },
+  {
+    "id": 61,
+    "content": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (bổ sung, phát triển năm 2011) đã phát triển mô hình chủ nghĩa xã hội Việt Nam với tám đặc trưng, tám đặc trưng đã bao hàm:",
+    "options": [
+      "A. Phương hướng xây dựng chủ nghĩa xã hội",
+      "B. Mô hình chủ nghĩa xã hội",
+      "C. Mục tiêu, bản chất, nội dung của xã hội xã hội chủ nghĩa.",
+      "D. Mục tiêu tổng quát đến năm 2030"
+    ],
+    "correct_answer": "C"
+  },
+  {
+    "id": 62,
+    "content": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (bổ sung, phát triển năm 2011) đã phát triển mô hình chủ nghĩa xã hội Việt Nam với tám đặc trưng, trong đó đặc trưng về văn hóa là:",
+    "options": [
+      "A. Dân tộc, khoa học, đại chúng",
+      "B. Có nội dung xã hội chủ nghĩa, có tính dân tộc và đại chúng",
+      "C. Tiên tiến, đậm đà bản sắc dân tộc",
+      "D. Dân tộc, khoa học và mang nội dung xã hội chủ nghĩa"
+    ],
+    "correct_answer": "C"
+  },
+  {
+    "id": 63,
+    "content": "Trong quá trình thực hiện các phương hướng cơ bản mà Cương lĩnh xây dựng đất nước trong thời quá độ lên chủ nghĩa xã hội (bổ sung và phát triển năm 2011), Đảng ta yêu cầu phải đặc biệt chú trọng nắm vững và giải quyết tốt các mối quan hệ, trong đó có:",
+    "options": [
+      "A. Nắm vững và giải quyết tốt mối quan hệ giữa kinh tế nhiều thành phần và kinh tế thị trường",
+      "B. Nắm vững và giải quyết tốt mối quan hệ giữa đổi mới, ổn định và phát triển",
+      "C. Nắm vững và giải quyết tốt mối quan hệ giữa phát triển nhanh lực lượng sản xuất và hoàn thiện nhanh quan hệ sản xuất xã hội chủ nghĩa",
+      "D. Nắm vững và giải quyết tốt mối quan hệ giữa kinh tế tư nhân và kinh tế nhà nước"
+    ],
+    "correct_answer": "B"
+  },
+  {
+    "id": 64,
+    "content": "Trong quá trình thực hiện các phương hướng cơ bản mà Cương lĩnh xây dựng đất nước trong thời quá độ lên chủ nghĩa xã hội (bổ sung và phát triển năm 2011), Đảng ta yêu cầu phải đặc biệt chú trọng nắm vững và giải quyết tốt các mối quan hệ, trong đó có:",
+    "options": [
+      "A. Nắm vững và giải quyết tốt mối quan hệ giữa Phát triển giáo dục và phát triển y tế",
+      "B. Nắm vững và giải quyết tốt mối quan hệ giữa kinh tế thị trường và định hướng xã hội chủ nghĩa",
+      "C. Nắm vững và giải quyết tốt mối quan hệ giữa phát triển nhanh lực lượng sản xuất và hoàn thiện nhanh quan hệ sản xuất xã hội chủ nghĩa",
+      "D. Nắm vững và giải quyết tốt mối quan hệ giữa kinh tế tư nhân và kinh tế nhà nước"
+    ],
+    "correct_answer": "B"
+  },
+  {
+    "id": 65,
+    "content": "Khái niệm dùng để chỉ một cộng đồng người đặc biệt, có vai trò quyết định đến sự tồn tại và phát triển của xã hội?",
+    "options": ["A. Dân tộc", "B. Bộ tộc", "C. Bộ lạc", "D. Gia đình"],
+    "correct_answer": "D"
+  },
+  {
+    "id": 66,
+    "content": "Trong gia đình quan hệ nào là cơ sở, nền tảng hình thành nên các mối quan hệ khác?",
+    "options": ["A. Quan hệ hôn nhân", "B. Quan hệ huyết thống", "C. Quan hệ kinh tế", "D. Quan hệ nuôi dưỡng"],
+    "correct_answer": "A"
+  },
+  {
+    "id": 67,
+    "content": "Trong gia đình, mối quan hệ nào là quan hệ tự nhiên, là yếu tố mạnh mẽ nhất gắn kết các thành viên trong gia đình với nhau?",
+    "options": ["A. Quan hệ hôn nhân", "B. Quan hệ huyết thống", "C. Quan hệ kinh tế", "D. Quan hệ nuôi dưỡng"],
+    "correct_answer": "B"
+  },
+  {
+    "id": 68,
+    "content": "Cộng đồng nào được ví như tế bào của xã hội?",
+    "options": ["A. Nhà nước", "B. Dân tộc", "C. Gia đình", "D. Dân cư"],
+    "correct_answer": "C"
+  },
+  {
+    "id": 69,
+    "content": "Cộng đồng xã hội đầu tiên mà mỗi cá nhân sinh sống, có ảnh hưởng rất lớn đến sự hình thành và phát triển nhân cách của từng con người, đó là:",
+    "options": ["A. Dân tộc", "B. Bộ tộc", "C. Bộ lạc", "D. Gia đình"],
+    "correct_answer": "D"
+  },
+  {
+    "id": 70,
+    "content": "Một trong những cộng đồng để xã hội tác động đến cá nhân, là:",
+    "options": ["A. Văn hóa", "B. Gia đình", "C. Giáo dục", "D. Nơi sinh sống"],
+    "correct_answer": "B"
+  },
+  {
+    "id": 71,
+    "content": "Theo quan điểm của Chủ nghĩa Mác – Lênin: tái sản xuất ra con người để duy trì nòi giống, là:",
+    "options": [
+      "A. Nhiệm vụ cơ bản của gia đình",
+      "B. Vị trí cơ bản của gia đình",
+      "C. Tính chất cơ bản của gia đình",
+      "D. Chức năng cơ bản của gia đình"
+    ],
+    "correct_answer": "D"
+  },
+  {
+    "id": 72,
+    "content": "Theo quan điểm của Chủ nghĩa Mác – Lênin: nuôi dưỡng và giáo dục con cái trở thành người có ích cho xã hội, là:",
+    "options": [
+      "A. Nhiệm vụ cơ bản của gia đình",
+      "B. Vị trí cơ bản của gia đình",
+      "C. Tính chất cơ bản của gia đình",
+      "D. Chức năng cơ bản của gia đình"
+    ],
+    "correct_answer": "D"
+  },
+  {
+    "id": 73,
+    "content": "Theo quan điểm của Chủ nghĩa Mác – Lênin: thỏa mãn nhu cầu tâm sinh lý, duy trì tình cảm cho các thành viên trong gia đình, là:",
+    "options": [
+      "A. Nhiệm vụ cơ bản của gia đình",
+      "B. Vị trí cơ bản của gia đình",
+      "C. Tính chất cơ bản của gia đình",
+      "D. Chức năng cơ bản của gia đình"
+    ],
+    "correct_answer": "D"
+  },
+  {
+    "id": 74,
+    "content": "Chủ nghĩa Mác – Lênin khẳng định: Gia đình là cầu nối giữa cá nhân với xã hội, tức là muốn đề cập đến:",
+    "options": [
+      "A. Nhiệm vụ của gia đình với xã hội",
+      "B. Vị trí của gia đình trong xã hội",
+      "C. Tính chất của gia đình trong xã hội",
+      "D. Chức năng của gia đình trong xã hội"
+    ],
+    "correct_answer": "D"
+  },
+  {
+    "id": 75,
+    "content": "Theo quan điểm Chủ nghĩa Mác – Lênin, gia đình có mấy chức năng cơ bản?",
+    "options": ["A. 3", "B. 4", "C. 5", "D. 6"],
+    "correct_answer": "B"
+  },
+  {
+    "id": 76,
+    "content": "Theo quan điểm Chủ nghĩa Mác – Lênin, chức năng nào là chức năng thường xuyên của gia đình?",
+    "options": [
+      "A. Tái sản xuất ra con người",
+      "B. Nuôi dưỡng và giáo dục con cái trở thành người có ích cho xã hội",
+      "C. Phát triển kinh tế và tổ chức tiêu dùng",
+      "D. Thỏa mãn nhu cầu tâm sinh lý, duy trì tình cảm cho các thành viên trong gia đình"
+    ],
+    "correct_answer": "D"
+  },
+  {
+    "id": 77,
+    "content": "Theo quan điểm của Chủ nghĩa Mác – Lênin: gia đình là nơi lưu giữ truyền thống văn hóa của dân tộc cũng như tộc người. Điều này đề cập đến:",
+    "options": [
+      "A. Nhiệm vụ của gia đình",
+      "B. Vị trí của gia đình",
+      "C. Tính chất của gia đình",
+      "D. Chức năng của gia đình"
+    ],
+    "correct_answer": "D"
+  },
+  {
+    "id": 78,
+    "content": "Theo quan điểm của Chủ nghĩa Mác – Lênin: gia đình là một tổ chức chính trị của xã hội, là nơi tổ chức thực hiện chính sách, pháp luật của nhà nước và quy chế của làng xã. Điều này đề cập đến:",
+    "options": [
+      "A. Nhiệm vụ của gia đình",
+      "B. Vị trí của gia đình",
+      "C. Tính chất của gia đình",
+      "D. Chức năng của gia đình"
+    ],
+    "correct_answer": "D"
+  },
+  {
+    "id": 79,
+    "content": "Theo quan điểm của Chủ nghĩa Mác – Lênin, cơ sở chính trị để xây dựng gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội là:",
+    "options": [
+      "A. Đấu tranh giành chính quyền",
+      "B. Thiết lập nhà nước xã hội chủ nghĩa",
+      "C. Đấu tranh giải phóng phụ nữ",
+      "D. Xây dựng Luật Hôn nhân và Gia đình"
+    ],
+    "correct_answer": "B"
+  },
+  {
+    "id": 80,
+    "content": "Theo quan điểm của Chủ nghĩa Mác – Lênin, hôn nhân tiến bộ là:",
+    "options": [
+      "A. Hôn nhân tự nguyện",
+      "B. Hôn nhân xuất phát từ tình yêu giữa nam và nữ; hôn nhân một vợ, một chồng; đúng pháp luật",
+      "C. Hôn nhân đúng pháp luật",
+      "D. Hôn nhân đảm bảo cho nam và nữ có quyền tự do kết hôn và tự do ly hôn"
+    ],
+    "correct_answer": "B"
+  },
+  {
+    "id": 81,
+    "content": "Theo quan điểm của Chủ nghĩa Mác – Lênin, bản chất của tình yêu là:",
+    "options": ["A. Mù quáng", "B. Say đắm", "C. Không chia sẻ", "D. Hy sinh"],
+    "correct_answer": "B"
+  },
+  {
+    "id": 82,
+    "content": "Trong xã hội, cộng đồng nào được ví như một tế bào tự nhiên, là một đơn vị cơ sở để tạo nên cơ thể - xã hội?",
+    "options": ["A. Nhà nước", "B. Dân tộc", "C. Gia đình", "D. Dân cư"],
+    "correct_answer": "C"
+  },
+  {
+    "id": 83,
+    "content": "Theo quan điểm của Chủ nghĩa Mác – Lênin, mức độ tác động của gia đình đối với xã hội phụ thuộc vào yếu tố nào sau đây?",
+    "options": [
+      "A. Chế độ giáo dục của xã hội",
+      "B. Bản chất nền văn hóa của xã hội",
+      "C. Bản chất của từng chế độ xã hội",
+      "D. Truyền thống văn hóa của gia đình"
+    ],
+    "correct_answer": "C"
+  },
+  {
+    "id": 84,
+    "content": "Theo quan điểm của Chủ nghĩa Mác – Lênin, mức độ tác động của gia đình đối với xã hội phụ thuộc vào yếu tố nào sau đây?",
+    "options": [
+      "A. Chế độ giáo dục của xã hội",
+      "B. Bản chất nền văn hóa của xã hội",
+      "C. Đường lối, chính sách của giai cấp cầm quyền",
+      "D. Truyền thống văn hóa của gia đình"
+    ],
+    "correct_answer": "C"
+  },
+  {
+    "id": 85,
+    "content": "Theo quan điểm của Chủ nghĩa Mác – Lênin, yếu tố nào đã hạn chế rất lớn đến sự tác động của gia đình đối với xã hội?",
+    "options": [
+      "A. Chế độ tư hữu về tư liệu sản xuất",
+      "B. Chế độ giáo dục của xã hội",
+      "C. Bản chất nền văn hóa của xã hội",
+      "D. Truyền thống văn hóa của gia đình"
+    ],
+    "correct_answer": "A"
+  },
+  {
+    "id": 86,
+    "content": "Theo quan điểm của Chủ nghĩa Mác – Lênin, yếu tố nào đã hạn chế rất lớn đến sự tác động của gia đình đối với xã hội?",
+    "options": [
+      "A. Sự bất bình đẳng trong quan hệ xã hội và quan hệ gia đình",
+      "B. Chế độ giáo dục của xã hội",
+      "C. Bản chất nền văn hóa của xã hội",
+      "D. Truyền thống văn hóa của gia đình"
+    ],
+    "correct_answer": "A"
+  },
+  {
+    "id": 87,
+    "content": "Trong bất cứ mọi chế độ xã hội, giai cấp cầm quyền muốn quản lý xã hội theo yêu cầu của mình, đều coi trọng yếu tố nào sau đây?",
+    "options": [
+      "A. Xây dựng và củng cố gia đình.",
+      "B. Phát triển giáo dục",
+      "C. Phát triển văn hóa",
+      "D. Xây dựng chính sách phù hợp"
+    ],
+    "correct_answer": "A"
+  },
+  {
+    "id": 88,
+    "content": "Khẳng định: “Nếu không giải phóng phụ nữ là xây dựng chủ nghĩa xã hội chỉ một nửa”, là của ai?",
+    "options": ["A. Hồ Chí Minh", "B. C.Mác", "C. Ph.Ăngghen", "D. V.I.Lênin"],
+    "correct_answer": "A"
+  },
+  {
+    "id": 89,
+    "content": "Nội dung nào sau đây xác định vị trí của gia đình?",
+    "options": [
+      "A. Tái sản xuất ra con người",
+      "B. Nuôi dưỡng giáo dục con người",
+      "C. Tổ chức đời sống kinh tế",
+      "D. Tổ ấm mang lại các giá trị hạnh phúc"
+    ],
+    "correct_answer": "D"
+  },
+  {
+    "id": 90,
+    "content": "Nội dung nào sau đây xác định vị trí của gia đình?",
+    "options": [
+      "A. Tái sản xuất ra con người",
+      "B. Nuôi dưỡng giáo dục con người",
+      "C. Tổ chức đời sống kinh tế",
+      "D. Cầu nối giữa cá nhân và xã hội"
+    ],
+    "correct_answer": "D"
+  },
+  {
+    "id": 91,
+    "content": "Nội dung nào sau đây xác định chức năng của gia đình?",
+    "options": [
+      "A. Tế bào của xã hội",
+      "B. Tái sản xuất con người",
+      "C. Tổ ấm mang lại các giá trị hạnh phúc",
+      "D. Cầu nối giữa cá nhân và xã hội"
+    ],
+    "correct_answer": "B"
+  },
+  {
+    "id": 92,
+    "content": "Nội dung nào sau đây xác định chức năng của gia đình?",
+    "options": [
+      "A. Tế bào của xã hội",
+      "B. Thỏa mãn nhu cầu tâm sinh lý, duy trì tình cảm gia đình",
+      "C. Tổ ấm mang lại các giá trị hạnh phúc",
+      "D. Cầu nối giữa cá nhân và xã hội"
+    ],
+    "correct_answer": "B"
+  },
+  {
+    "id": 93,
+    "content": "Đâu là chức năng đặc thù của gia đình mà không một cộng đồng nào có thể thay thế?",
+    "options": ["A. Tổ chức kinh tế", "B. Tái sản xuất ra con người", "C. Nuôi dưỡng, giáo dục", "D. Duy trì tình cảm"],
+    "correct_answer": "B"
+  },
+  {
+    "id": 94,
+    "content": "Trong các chức năng của gia đình, chức năng nào thể hiện tình cảm thiêng liêng, trách nhiệm của cha mẹ với con cái, đồng thời thể hiện trách nhiệm của gia đình với xã hội?",
+    "options": ["A. Tổ chức kinh tế", "B. Tái sản xuất ra con người", "C. Nuôi dưỡng, giáo dục", "D. Duy trì tình cảm"],
+    "correct_answer": "C"
+  },
+  {
+    "id": 95,
+    "content": "Vị trí của gia đình đối với xã hội được thể hiện như thế nào?",
+    "options": [
+      "A. Gia đình là tế bào của xã hội.",
+      "B. Gia đình là một đơn vị kinh tế của xã hội.",
+      "C. Gia đình là một tổ chức chính trị của xã hội.",
+      "D. Gia đình là một cơ sở giáo dục của xã hội."
+    ],
+    "correct_answer": "A"
+  },
+  {
+    "id": 96,
+    "content": "Chức năng nào là chức năng đặc thù của gia đình?",
+    "options": [
+      "A. Chức năng tái sản xuất ra con người.",
+      "B. Chức năng kinh tế.",
+      "C. Chức năng thỏa mãn nhu cầu tâm sinh lý, duy trì tình cảm gia đình.",
+      "D. Chức năng nuôi dưỡng, giáo dục."
+    ],
+    "correct_answer": "A"
+  },
+  {
+    "id": 97,
+    "content": "Luận điểm: \"Nhiều gia đình cộng lại mới thành xã hội, xã hội tốt thì gia đình càng tốt, gia đình tốt thì xã hội mới tốt. Hạt nhân của xã hội là gia đình\" là của ai?",
+    "options": ["A. Ph. Ăngghen.", "B. C.Mác", "C. Hồ Chí Minh.", "D. V.I. Lênin."],
+    "correct_answer": "C"
+  },
+  {
+    "id": 98,
+    "content": "Gia đình được hình thành dựa trên cơ sở của những mối quan hệ nào?",
+    "options": [
+      "A. Quan hệ hôn nhân.",
+      "B. Quan hệ hôn nhân và huyết thống.",
+      "C. Quan hệ huyết thống.",
+      "D. Quan hệ hôn nhân, quan hệ huyết thống và quan hệ nuôi dưỡng."
+    ],
+    "correct_answer": "D"
+  },
+  {
+    "id": 99,
+    "content": "Để xây dựng gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội, cần dựa trên cơ sở nào?",
+    "options": [
+      "A. Cơ sở kinh tế - xã hội; cơ sở chính trị - xã hội.",
+      "B. Cơ sở kinh tế - xã hội; cơ sở chính trị - xã hội; cơ sở văn hóa.",
+      "C. Cơ sở kinh tế; cơ sở chính trị.",
+      "D. Cơ sở kinh tế - xã hội; cơ sở chính trị - xã hội; cơ sở văn hóa; chế độ hôn nhân tiến bộ."
+    ],
+    "correct_answer": "D"
+  },
+  {
+    "id": 100,
+    "content": "Cơ sở kinh tế để xây dựng gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội là gì?",
+    "options": [
+      "A. Phát triển hệ thống giáo dục, đào tạo, khoa học và công nghệ góp phần nâng cao trình độ dân trí, kiến thức và khoa học công nghệ của xã hội.",
+      "B. Thiết lập chính quyền của giai cấp công nhân và nhân dân lao động - nhà nước xã hội chủ nghĩa.",
+      "C. Xóa bỏ chế độ tư hữu, thiết lập chế dộ công hữu về những tư liệu sản xuất.",
+      "D. Xây dựng hệ thống chính sách xã hội đảm bảo lợi ích chung của công dân, các thành viên trong gia đình."
+    ],
+    "correct_answer": "C"
+  },
+  {
+    "id": 101,
+    "content": "Sự tác động của gia đình đối với sự phát triển của xã hội không phụ thuộc vào yếu tố nào sau đây?",
+    "options": [
+      "A. Phụ thuộc vào yếu tố chủ quan của người làm chủ gia đình.",
+      "B. Phụ thuộc vào đường lối chính sách của giai cấp cầm quyền.",
+      "C. Phụ thuộc vào bản chất của từng chế độ xã hội.",
+      "D. Phụ thuộc vào mô hình, kết cấu, đặc điểm của mỗi gia đình trong lịch sử."
+    ],
+    "correct_answer": "A"
+  },
+  {
+    "id": 102,
+    "content": "Chức năng thỏa mãn nhu cầu tâm sinh lý, duy trì tình cảm gia đình được thể hiện như thế nào?",
+    "options": [
+      "A. Gia đình là nơi thỏa mãn nhu cầu tình cảm, văn hóa, tinh thần cho các thành viên, đảm bảo sự cân bằng tâm lý, bảo vệ, chăm sóc sức khỏe cho những thành viên trong gia đình.",
+      "B. Gia đình còn là một đơn vị tiêu dùng trong xã hội.",
+      "C. Gia đình tham gia trực tiếp vào quá trình sản xuất và tái sản xuất ra tư liệu sản xuất và tư liệu tiêu dùng.",
+      "D. Gia đình là môi trường văn hóa, giáo dục, mỗi thành viên đều là chủ thể sáng tạo văn hóa, chủ thể giáo dục, cũng là người hưởng thụ các giá trị văn hóa."
+    ],
+    "correct_answer": "A"
+  },
+  {
+    "id": 103,
+    "content": "Xu hướng nào sau đây thể hiện sự biến đổi về chức năng tái sản xuất ra con người của gia đình?",
+    "options": [
+      "A. Xu hướng người đàn ông nắm quyền lực trong gia đình.",
+      "B. Xu hướng càng đông con càng tốt.",
+      "C. Xu hướng giảm số con và giảm nhu cầu nhất thiết phải có con trai.",
+      "D. Xu hướng trọng nam khinh nữ tăng lên."
+    ],
+    "correct_answer": "C"
+  },
+  {
+    "id": 104,
+    "content": "Chức năng nào của gia đình đáp ứng nhu cầu về sức lao động của xã hội và duy trì sự trường tồn của xã hội?",
+    "options": [
+      "A. Chức năng tái sản xuất ra con người.",
+      "B. Chức năng nuôi dưỡng, giáo dục.",
+      "C. Chức năng duy trì tình cảm gia đình.",
+      "D. Chức năng kinh tế và tổ chức tiêu dùng."
+    ],
+    "correct_answer": "A"
+  },
+  {
+    "id": 105,
+    "content": "Đâu KHÔNG phải là phương hướng xây dựng gia đình Việt Nam hiện nay?",
+    "options": [
+      "A. Khuyến khích các gia đình sinh nhiều con.",
+      "B. Đẩy mạnh phát triển kinh tế - xã hội, nâng cao đời sống vật chất, kinh tế hộ gia đình.",
+      "C. Kế thừa những giá trị của gia đình truyền thống, đồng thời tiếp thu những tiến bộ của nhân loại về gia đình.",
+      "D. Phát triển và nâng cao chất lượng phong trào xây dựng gia đình văn hóa."
+    ],
+    "correct_answer": "A"
+  },
+  {
+    "id": 106,
+    "content": "Hôn nhân tiến bộ là hôn nhân được xây dựng trên cơ sở nào?",
+    "options": [
+      "A. Hôn nhân bền vững không được phép ly hôn.",
+      "B. Hôn nhân đa thê.",
+      "C. Hôn nhân quần hôn.",
+      "D. Hôn nhân một vợ một chồng, vợ chồng bình đẳng."
+    ],
+    "correct_answer": "D"
+  },
+  {
+    "id": 107,
+    "content": "Luận điểm: \"Nếu nghĩa vụ của vợ và chồng là phải thương yêu nhau thì nghĩa vụ của những kẻ yêu nhau há chẳng phải kết hôn với nhau và không được kết hôn với người khác hay sao\" là của ai?",
+    "options": ["A. Hồ Chí Minh", "B. C.Mác", "C. Ph. Ăngghen.", "D. V.I. Lênin."],
+    "correct_answer": "C"
+  },
+  {
+    "id": 108,
+    "content": "Yếu tố nào quyết định nhất đến sự thay thế của các hình thức gia đình trong lịch sử?",
+    "options": ["A. Yếu tố văn hóa.", "B. Yếu tố tâm linh.", "C. Yếu tố chính trị.", "D. Yếu tố kinh tế."],
+    "correct_answer": "D"
+  },
+  {
+    "id": 109,
+    "content": "Theo quan điểm của Đảng ta việc, xây dựng gia đình no ấm, tiến bộ, hạnh phúc, văn minh được xác định như thế nào?",
+    "options": [
+      "A. Vừa là trách nhiệm của toàn xã hội vừa là ý thức của mỗi cá nhân.",
+      "B. Là mục tiêu của sự phát triển xã hội.",
+      "C. Vừa là mục tiêu vừa là động lực của sự phát triển xã hội.",
+      "D. Là động lực của sự phát triển xã hội."
+    ],
+    "correct_answer": "C"
+  },
+  {
+    "id": 110,
+    "content": "Đâu không phải là chức năng cơ bản của gia đình",
+    "options": [
+      "A. Tái sản xuất ra con người",
+      "B. Cầu nối giữa cá nhân với xã hội",
+      "C. Kinh tế và tổ chức tiêu dùng",
+      "D. Thỏa mãn nhu cầu tâm sinh lý, duy trì tình cảm gia đình"
+    ],
+    "correct_answer": "B"
+  },
+  {
+    "id": 111,
+    "content": "Có mấy phương hướng cơ bản để xây dựng và phát triển gia đình Việt Nam trong thời kỳ quá độ lên chủ nghĩa xã hội?",
+    "options": ["A. 6", "B. 4", "C. 3", "D. 5"],
+    "correct_answer": "B"
+  },
+  {
+    "id": 112,
+    "content": "Việc gia đình truyền thống Việt Nam thường sinh đông con là do yếu tố nào quyết định?",
+    "options": [
+      "A. Nhu cầu sản xuất nông nghiệp",
+      "B. Nhu cầu kết nối, duy trì quan hệ gia đình",
+      "C. Nhu cầu nối dõi tông đường",
+      "D. Nhu cầu đánh giặc giữ nước"
+    ],
+    "correct_answer": "A"
+  },
+  {
+    "id": 113,
+    "content": "Sự biến đổi của gia đình Việt Nam trong thời kỳ quá độ lên chủ nghĩa xã hội thể hiện như thế nào?",
+    "options": [
+      "A. Biến đổi quy mô, kết cấu của gia đình",
+      "B. Biến đổi trong thực hiện các chức năng của gia đình",
+      "C. Biến đổi trong các mối quan hệ gia đình",
+      "D. Tất cả đều đúng"
+    ],
+    "correct_answer": "D"
+  },
+  {
+    "id": 114,
+    "content": "Trong gia đình Việt Nam hiện nay, người chủ gia đình được quan niệm là người:",
+    "options": [
+      "A. Có những phẩm chất, năng lực và đóng góp vượt trội, được các thành viên trong gia đình coi trọng; là người kiếm nhiều tiền",
+      "B. Người kiếm ra nhiều tiền, yêu thương và chăm sóc các thành viên trong gia đình",
+      "C. Người có đạo đức, có địa vị trong xã hội và được đồng nghiệp coi trọng",
+      "D. Người có năng lực, có nhiều tiền và có địa vị trong xã hội"
+    ],
+    "correct_answer": "A"
+  },
+  {
+    "id": 115,
+    "content": "Quan điểm sau đây của ai: “Nếu không giải phóng phụ nữ là xây dựng chủ nghĩa xã hội chỉ một nửa”?",
+    "options": ["A. Ph. Ăngghen", "B. C. Mác", "C. V. Lênin", "D. Hồ Chí Minh"],
+    "correct_answer": "D"
+  },
+  {
+    "id": 116,
+    "content": "Hiện tượng trẻ em hư, bỏ học sớm, lang thang, nghiện hút ma túy, v. là một trong những biểu hiện của sự suy giảm chức năng nào sau đây của gia đình?",
+    "options": [
+      "A. Chức năng nuôi dưỡng, giáo dục",
+      "B. Chức năng kinh tế",
+      "C. Chức năng sinh đẻ",
+      "D. Chức năng tiêu dùng"
+    ],
+    "correct_answer": "A"
+  },
+  {
+    "id": 117,
+    "content": "Yếu tố nào tác động trực tiếp đến việc giảm số lượng con cái trong gia đình Việt Nam hiện nay?",
+    "options": [
+      "A. Sự điều chỉnh chính sách dân số của Nhà nước",
+      "B. Sự phát triển của y học hiện đại",
+      "C. Sự thay đổi trong tư duy của xã hội",
+      "D. Tất cả các ý trên."
+    ],
+    "correct_answer": "D"
+  },
+  {
+    "id": 118,
+    "content": "Đâu KHÔNG phải là phương hướng xây dựng gia đình Việt Nam hiện nay?",
+    "options": [
+      "A. Khuyến khích các gia đình sinh nhiều con.",
+      "B. Đẩy mạnh phát triển kinh tế - xã hội, nâng cao đời sống vật chất, kinh tế hộ gia đình.",
+      "C. Kế thừa những giá trị của gia đình truyền thống, đồng thời tiếp thu những tiến bộ của nhân loại về gia đình.",
+      "D. Phát triển và nâng cao chất lượng phong trào xây dựng gia đình văn hóa."
+    ],
+    "correct_answer": "A"
+  },
+  {
+    "id": 119,
+    "content": "Sự biến đổi của gia đình hiện nay theo xu hướng nào?",
+    "options": [
+      "A. Quy mô gia đình mở rộng hơn.",
+      "B. Quy mô gia đình thu hẹp nhỏ lại.",
+      "C. Các thành viên trong gia đình dành nhiều thời gian cho gia đình.",
+      "D. Các thành viên trong gia đình trở nên nhiều hơn."
+    ],
+    "correct_answer": "B"
+  },
+  {
+    "id": 120,
+    "content": "Theo quan điểm của Đảng ta việc, xây dựng gia đình no ấm, tiến bộ, hạnh phúc, văn minh được xác định như thế nào?",
+    "options": [
+      "A. Vừa là trách nhiệm của toàn xã hội vừa là ý thức của mỗi cá nhân.",
+      "B. Là động lực của sự phát triển xã hội.",
+      "C. Là mục tiêu của sự phát triển xã hội.",
+      "D. Vừa là mục tiêu vừa là động lực của sự phát triển xã hội."
+    ],
+    "correct_answer": "D"
+  },
+  {
+    "id": 121,
+    "content": "Trong thời kỳ quá độ lên chủ nghĩa xã hội, yếu tố nào có tác động mạnh mẽ nhất đến sự biến đổi của gia đình Việt Nam?",
+    "options": [
+      "A. Sự phát triển của nông nghiệp truyền thống",
+      "B. Ảnh hưởng của văn hóa phương Tây",
+      "C. Sự phát triển của kinh tế thị trường định hướng xã hội chủ nghĩa",
+      "D. Quá trình đô thị hóa tự phát"
+    ],
+    "correct_answer": "C"
+  },
+  {
+    "id": 122,
+    "content": "Gia đình Việt Nam hiện nay đang chuyển từ mô hình nào sang mô hình nào?",
+    "options": [
+      "A. Từ gia đình nhỏ sang gia đình lớn",
+      "B. Từ gia đình hạt nhân sang gia đình dòng họ",
+      "C. Từ gia đình truyền thống sang gia đình hạt nhân hiện đại",
+      "D. Từ gia đình đơn thân sang gia đình đa thế hệ"
+    ],
+    "correct_answer": "C"
+  },
+  {
+    "id": 123,
+    "content": "Một trong những biểu hiện của sự biến đổi gia đình Việt Nam trong thời kỳ quá độ là gì?",
+    "options": [
+      "A. Tăng tỷ lệ sinh con",
+      "B. Giảm quy mô gia đình",
+      "C. Mở rộng quyền lực gia trưởng",
+      "D. Phụ nữ ít tham gia lao động xã hội"
+    ],
+    "correct_answer": "B"
+  },
+  {
+    "id": 124,
+    "content": "Gia đình Việt Nam trong thời kỳ quá độ cần được xây dựng theo phương hướng nào?",
+    "options": [
+      "A. Dựa trên mô hình gia đình truyền thống",
+      "B. Theo hướng văn minh, tiến bộ, hạnh phúc",
+      "C. Theo hướng tập thể hóa hoàn toàn",
+      "D. Theo mô hình gia đình châu Âu cổ điển"
+    ],
+    "correct_answer": "B"
+  },
+  {
+    "id": 125,
+    "content": "Mục tiêu xây dựng gia đình Việt Nam xã hội chủ nghĩa là gì?",
+    "options": [
+      "A. Giàu có và quyền lực",
+      "B. Dân chủ, công bằng, văn minh",
+      "C. No ấm, tiến bộ, hạnh phúc",
+      "D. Gắn bó chặt chẽ về kinh tế"
+    ],
+    "correct_answer": "C"
+  },
+  {
+    "id": 126,
+    "content": "Trong xây dựng gia đình mới, yếu tố nào được coi là nền tảng tinh thần vững chắc?",
+    "options": [
+      "A. Tín ngưỡng dân gian",
+      "B. Văn hóa truyền thống Việt Nam",
+      "C. Lối sống phương Tây",
+      "D. Sự phát triển công nghệ"
+    ],
+    "correct_answer": "B"
+  },
+  {
+    "id": 127,
+    "content": "Một trong những đặc trưng của gia đình Việt Nam xã hội chủ nghĩa là gì?",
+    "options": [
+      "A. Có quan hệ huyết thống chặt chẽ",
+      "B. Có bình đẳng giới, tôn trọng lẫn nhau",
+      "C. Có phân chia vai trò cứng nhắc",
+      "D. Có tính khép kín với xã hội"
+    ],
+    "correct_answer": "B"
+  },
+  {
+    "id": 128,
+    "content": "Ai là người giữ vai trò trung tâm trong việc xây dựng gia đình Việt Nam hiện nay?",
+    "options": ["A. Nhà nước", "B. Cộng đồng dân cư", "C. Mỗi thành viên trong gia đình", "D. Các tổ chức tôn giáo"],
+    "correct_answer": "C"
+  },
+  {
+    "id": 129,
+    "content": "Một trong những nhiệm vụ trọng tâm để xây dựng gia đình Việt Nam trong thời kỳ quá độ là gì?",
+    "options": [
+      "A. Tăng cường vai trò của nhà nước",
+      "B. Phát triển kinh tế gia đình",
+      "C. Thúc đẩy bình đẳng giới",
+      "D. Bảo tồn truyền thống gia đình"
+    ],
+    "correct_answer": "C"
+  },
+  {
+    "id": 130,
+    "content": "Trong quá trình công nghiệp hóa, hiện đại hóa, gia đình cần:",
+    "options": [
+      "A. Giữ nguyên mô hình cũ",
+      "B. Chủ động thích ứng với biến đổi xã hội",
+      "C. Cắt đứt truyền thống",
+      "D. Chỉ tập trung phát triển kinh tế"
+    ],
+    "correct_answer": "B"
+  },
+  {
+    "id": 131,
+    "content": "Gia đình Việt Nam xã hội chủ nghĩa được xem là:",
+    "options": [
+      "A. Tế bào của xã hội mới",
+      "B. Đơn vị hành chính cơ sở của Nhà nước",
+      "C. Trung tâm văn hóa truyền thống",
+      "D. Nơi tích trữ tài sản quốc gia"
+    ],
+    "correct_answer": "A"
+  },
+  {
+    "id": 132,
+    "content": "Yếu tố nào không phải là biểu hiện của sự biến đổi gia đình Việt Nam?",
+    "options": [
+      "A. Giảm quy mô gia đình",
+      "B. Tăng tỷ lệ sinh con",
+      "C. Thay đổi vai trò giới",
+      "D. Tăng cường bình đẳng"
+    ],
+    "correct_answer": "B"
+  },
+  {
+    "id": 133,
+    "content": "Phương hướng xây dựng gia đình Việt Nam cần tránh:",
+    "options": ["A. Văn minh", "B. Tiến bộ", "C. Tập thể hóa hoàn toàn", "D. Hạnh phúc"],
+    "correct_answer": "C"
+  },
+  {
+    "id": 134,
+    "content": "Nền tảng tinh thần của gia đình mới dựa trên:",
+    "options": [
+      "A. Tín ngưỡng dân gian",
+      "B. Văn hóa truyền thống Việt Nam",
+      "C. Lối sống phương Tây",
+      "D. Công nghệ hiện đại"
+    ],
+    "correct_answer": "B"
+  },
+  {
+    "id": 135,
+    "content": "Gia đình xã hội chủ nghĩa nhấn mạnh:",
+    "options": ["A. Quan hệ huyết thống", "B. Bình đẳng giới", "C. Phân chia vai trò cứng nhắc", "D. Tính khép kín"],
+    "correct_answer": "B"
+  },
+  {
+    "id": 136,
+    "content": "Theo Hồ Chí Minh trong tác phẩm Đường cách mệnh (1927), cách mạng muốn thành công trước hết phải có gì?",
+    "options": ["A. Quân đội mạnh", "B. Đảng cách mệnh", "C. Vũ khí hiện đại", "D. Đồng minh quốc tế"],
+    "correct_answer": "B"
+  },
+  {
+    "id": 137,
+    "content": "Theo chủ nghĩa Mác - Lênin, gia đình là hình thức cộng đồng xã hội đặc biệt dựa trên cơ sở nào?",
+    "options": [
+      "A. Hôn nhân và huyết thống",
+      "B. Kinh tế và xã hội",
+      "C. Chính trị và văn hóa",
+      "D. Tâm lý và tình cảm"
+    ],
+    "correct_answer": "A"
+  },
+  {
+    "id": 138,
+    "content": "Vị trí của gia đình trong xã hội được ví như gì?",
+    "options": ["A. Cầu nối", "B. Tế bào", "C. Tổ ấm", "D. Cầu nối và tổ ấm"],
+    "correct_answer": "B"
+  },
+  {
+    "id": 139,
+    "content": "Chức năng nào của gia đình là duy trì nòi giống?",
+    "options": ["A. Nuôi dưỡng giáo dục", "B. Tái sản xuất con người", "C. Kinh tế tiêu dùng", "D. Tâm sinh lý"],
+    "correct_answer": "B"
+  },
+  {
+    "id": 140,
+    "content": "Cơ sở kinh tế - xã hội để xây dựng gia đình trong thời kỳ quá độ là gì?",
+    "options": [
+      "A. Phát triển lực lượng sản xuất",
+      "B. Chế độ sở hữu xã hội chủ nghĩa",
+      "C. Quan hệ sản xuất mới",
+      "D. Cả A, B, C"
+    ],
+    "correct_answer": "D"
+  },
+  {
+    "id": 141,
+    "content": "Hôn nhân tiến bộ dựa trên cơ sở nào?",
+    "options": ["A. Tình yêu và tự nguyện", "B. Một vợ một chồng", "C. Bình đẳng", "D. Cả A, B, C"],
+    "correct_answer": "D"
+  },
+  {
+    "id": 142,
+    "content": "Sự biến đổi quy mô gia đình Việt Nam hiện nay là gì?",
+    "options": ["A. Mở rộng", "B. Thu nhỏ", "C. Giữ nguyên", "D. Đa dạng"],
+    "correct_answer": "B"
+  },
+  {
+    "id": 143,
+    "content": "Phong trào xây dựng gia đình văn hóa bắt đầu từ năm nào?",
+    "options": ["A. 1950", "B. 1960", "C. 1970", "D. 1980"],
+    "correct_answer": "B"
+  },
+  {
+    "id": 144,
+    "content": "Theo tư tưởng Hồ Chí Minh, hạt nhân của xã hội là gì?",
+    "options": ["A. Cá nhân", "B. Gia đình", "C. Cộng đồng", "D. Nhà nước"],
+    "correct_answer": "B"
+  },
+  {
+    "id": 145,
+    "content": "Quan hệ huyết thống trong gia đình là gì?",
+    "options": ["A. Quan hệ tự nhiên", "B. Quan hệ pháp lý", "C. Quan hệ kinh tế", "D. Quan hệ xã hội"],
+    "correct_answer": "A"
+  },
+  {
+    "id": 146,
+    "content": "Chức năng nuôi dưỡng giáo dục của gia đình có ảnh hưởng như thế nào?",
+    "options": ["A. Ngắn hạn", "B. Lâu dài và toàn diện", "C. Tạm thời", "D. Không đáng kể"],
+    "correct_answer": "B"
+  },
+  {
+    "id": 147,
+    "content": "Cơ sở văn hóa để xây dựng gia đình trong thời kỳ quá độ là gì?",
+    "options": [
+      "A. Phát triển giáo dục",
+      "B. Xây dựng giá trị văn hóa mới",
+      "C. Loại bỏ phong tục lạc hậu",
+      "D. Cả A, B, C"
+    ],
+    "correct_answer": "D"
+  },
+  {
+    "id": 148,
+    "content": "Hôn nhân tự nguyện xuất phát từ gì?",
+    "options": ["A. Tình yêu", "B. Kinh tế", "C. Xã hội", "D. Chính trị"],
+    "correct_answer": "A"
+  },
+  {
+    "id": 149,
+    "content": "Biến đổi quan hệ vợ chồng trong gia đình Việt Nam hiện nay là gì?",
+    "options": ["A. Gia trưởng", "B. Bình đẳng", "C. Phụ thuộc", "D. Truyền thống"],
+    "correct_answer": "B"
+  },
+  {
+    "id": 150,
+    "content": "Phương hướng tăng cường lãnh đạo của Đảng trong xây dựng gia đình là gì?",
+    "options": ["A. Tuyên truyền", "B. Chính sách", "C. Kế hoạch", "D. Cả A, B, C"],
+    "correct_answer": "D"
+  },
+  {
+    "id": 151,
+    "content": "Kinh tế hộ gia đình trong thời kỳ quá độ có vai trò như thế nào?",
+    "options": ["A. Không quan trọng", "B. Quan trọng trong nền kinh tế quốc dân", "C. Phụ thuộc", "D. Tạm thời"],
+    "correct_answer": "B"
+  },
+  {
+    "id": 152,
+    "content": "Gia đình văn hóa là gì?",
+    "options": [
+      "A. No ấm, hòa thuận, tiến bộ",
+      "B. Thực hiện tốt nghĩa vụ công dân",
+      "C. Kế hoạch hóa gia đình",
+      "D. Cả A, B, C"
+    ],
+    "correct_answer": "D"
+  },
+  {
+    "id": 153,
+    "content": "Luật Hôn nhân và Gia đình năm 2014 quy định gì?",
+    "options": ["A. Bình đẳng giới", "B. Một vợ một chồng", "C. Tự nguyện hôn nhân", "D. Cả A, B, C"],
+    "correct_answer": "D"
+  },
+  {
+    "id": 154,
+    "content": "Sự biến đổi chức năng giáo dục của gia đình hiện nay là gì?",
+    "options": ["A. Giảm vai trò", "B. Tăng đầu tư tài chính", "C. Tập trung đạo đức", "D. Cả B, C"],
+    "correct_answer": "D"
+  },
+  {
+    "id": 155,
+    "content": "Thách thức lớn nhất của gia đình Việt Nam hiện nay là gì?",
+    "options": ["A. Mâu thuẫn thế hệ", "B. Kinh tế khó khăn", "C. Văn hóa ngoại lai", "D. Chính trị"],
+    "correct_answer": "A"
+  },
+  {
+    "id": 156,
+    "content": "Theo Mác và Ăngghen, quan hệ gia đình là quan hệ nào?",
+    "options": ["A. Giữa chồng vợ, cha mẹ con cái", "B. Giữa anh em", "C. Giữa ông bà cháu", "D. Cả A, B, C"],
+    "correct_answer": "A"
+  },
+  {
+    "id": 157,
+    "content": "Quan hệ nuôi dưỡng trong gia đình là gì?",
+    "options": ["A. Vật chất", "B. Tinh thần", "C. Cả A, B", "D. Pháp lý"],
+    "correct_answer": "C"
+  },
+  {
+    "id": 158,
+    "content": "Gia đình là môi trường tốt nhất để cá nhân phát triển như thế nào?",
+    "options": ["A. Yêu thương, nuôi dưỡng", "B. Chăm sóc, trưởng thành", "C. Cả A, B", "D. Lao động"],
+    "correct_answer": "C"
+  },
+  {
+    "id": 159,
+    "content": "Xã hội nhận thức đầy đủ về cá nhân qua gì?",
+    "options": ["A. Quan hệ gia đình", "B. Quan hệ xã hội", "C. Lao động", "D. Giáo dục"],
+    "correct_answer": "A"
+  },
+  {
+    "id": 160,
+    "content": "Trong xã hội phong kiến, quy định đối với phụ nữ là gì?",
+    "options": ["A. Trung thành với chồng cha", "B. Bình đẳng", "C. Tự do", "D. Giải phóng"],
+    "correct_answer": "A"
+  },
+  {
+    "id": 161,
+    "content": "Chức năng tái sản xuất con người quyết định đến gì?",
+    "options": ["A. Mật độ dân cư", "B. Nguồn lực lao động", "C. Cả A, B", "D. Kinh tế"],
+    "correct_answer": "C"
+  },
+  {
+    "id": 162,
+    "content": "Gia đình góp phần đào tạo thế hệ trẻ qua chức năng nào?",
+    "options": ["A. Tái sản xuất", "B. Nuôi dưỡng giáo dục", "C. Kinh tế", "D. Tâm sinh lý"],
+    "correct_answer": "B"
+  },
+  {
+    "id": 163,
+    "content": "Gia đình là đơn vị duy nhất tham gia tái sản xuất gì?",
+    "options": ["A. Tư liệu sản xuất", "B. Sức lao động", "C. Của cải vật chất", "D. Hàng hóa"],
+    "correct_answer": "B"
+  },
+  {
+    "id": 164,
+    "content": "Gia đình là chỗ dựa tình cảm cho mỗi người, là nơi nương tựa về mặt gì?",
+    "options": ["A. Vật chất", "B. Tinh thần", "C. Cả A, B", "D. Kinh tế"],
+    "correct_answer": "C"
+  },
+  {
+    "id": 165,
+    "content": "Gia đình có chức năng lưu giữ truyền thống gì?",
+    "options": ["A. Văn hóa dân tộc", "B. Chính trị", "C. Kinh tế", "D. Xã hội"],
+    "correct_answer": "A"
+  },
+  {
+    "id": 166,
+    "content": "Cơ sở kinh tế - xã hội để xây dựng gia đình là sự phát triển của gì?",
+    "options": ["A. Lực lượng sản xuất", "B. Quan hệ sản xuất mới", "C. Sở hữu xã hội chủ nghĩa", "D. Cả A, B, C"],
+    "correct_answer": "D"
+  },
+  {
+    "id": 167,
+    "content": "Xóa bỏ chế độ tư hữu là xóa bỏ nguồn gốc của gì trong gia đình?",
+    "options": ["A. Bất bình đẳng nam nữ", "B. Bóc lột", "C. Áp bức", "D. Cả A, B, C"],
+    "correct_answer": "D"
+  },
+  {
+    "id": 168,
+    "content": "Cơ sở chính trị để xây dựng gia đình là thiết lập chính quyền nào?",
+    "options": ["A. Tư sản", "B. Công nhân", "C. Xã hội chủ nghĩa", "D. Phong kiến"],
+    "correct_answer": "C"
+  },
+  {
+    "id": 169,
+    "content": "Nhà nước xã hội chủ nghĩa bảo vệ hạnh phúc gia đình qua gì?",
+    "options": ["A. Pháp luật", "B. Chính sách xã hội", "C. Cả A, B", "D. Giáo dục"],
+    "correct_answer": "C"
+  },
+  {
+    "id": 170,
+    "content": "Cơ sở văn hóa để xây dựng gia đình là xây dựng giá trị trên nền tảng gì?",
+    "options": ["A. Tư tưởng giai cấp công nhân", "B. Phát triển giáo dục", "C. Khoa học công nghệ", "D. Cả A, B, C"],
+    "correct_answer": "D"
+  },
+  {
+    "id": 171,
+    "content": "Hôn nhân tiến bộ là hôn nhân xuất phát từ gì?",
+    "options": ["A. Tình yêu nam nữ", "B. Tính toán kinh tế", "C. Địa vị xã hội", "D. Lý do khác"],
+    "correct_answer": "A"
+  },
+  {
+    "id": 172,
+    "content": "Chế độ hôn nhân một vợ một chồng thể hiện gì?",
+    "options": ["A. Bình đẳng vợ chồng", "B. Tự do lựa chọn", "C. Nghĩa vụ ngang nhau", "D. Cả A, B, C"],
+    "correct_answer": "D"
+  },
+  {
+    "id": 173,
+    "content": "Quan hệ hôn nhân được đảm bảo bằng gì?",
+    "options": ["A. Pháp lý", "B. Đạo lý", "C. Tình yêu", "D. Cả A, B"],
+    "correct_answer": "A"
+  },
+  {
+    "id": 174,
+    "content": "Gia đình Việt Nam ngày nay là gia đình gì?",
+    "options": ["A. Truyền thống", "B. Quá độ", "C. Hiện đại", "D. Hạt nhân"],
+    "correct_answer": "B"
+  },
+  {
+    "id": 175,
+    "content": "Quy mô gia đình Việt Nam hiện nay có xu hướng gì?",
+    "options": ["A. Thu nhỏ", "B. Mở rộng", "C. Giữ nguyên", "D. Đa dạng"],
+    "correct_answer": "A"
+  },
+  {
+    "id": 176,
+    "content": "Loại hình gia đình phổ biến nhất ở Việt Nam hiện nay là gì?",
+    "options": ["A. Đơn thân", "B. Hạt nhân nhỏ", "C. Đa thế hệ", "D. Mở rộng"],
+    "correct_answer": "B"
+  },
+  {
+    "id": 177,
+    "content": "Biến đổi chức năng tái sản xuất con người ở Việt Nam là gì?",
+    "options": ["A. Sinh nhiều con", "B. Sinh ít con", "C. Sinh đủ 2 con", "D. Không sinh con"],
+    "correct_answer": "C"
+  },
+  {
+    "id": 178,
+    "content": "Kinh tế hộ gia đình ở Việt Nam đang trở thành gì?",
+    "options": [
+      "A. Bộ phận quan trọng nền kinh tế quốc dân",
+      "B. Tự cấp tự túc",
+      "C. Hàng hóa nhỏ lẻ",
+      "D. Không quan trọng"
+    ],
+    "correct_answer": "A"
+  },
+  {
+    "id": 179,
+    "content": "Giáo dục gia đình hiện nay hướng đến gì?",
+    "options": ["A. Đạo đức truyền thống", "B. Kiến thức khoa học hiện đại", "C. Hòa nhập thế giới", "D. Cả B, C"],
+    "correct_answer": "D"
+  },
+  {
+    "id": 180,
+    "content": "Nhu cầu thỏa mãn tâm lý - tình cảm trong gia đình hiện nay đang gì?",
+    "options": ["A. Giảm đi", "B. Tăng lên", "C. Giữ nguyên", "D. Không đổi"],
+    "correct_answer": "B"
+  },
+  {
+    "id": 181,
+    "content": "Tác động của công nghiệp hóa dẫn đến gì trong gia đình?",
+    "options": ["A. Phân hóa giàu nghèo", "B. Bình đẳng", "C. Đoàn kết", "D. Hạnh phúc"],
+    "correct_answer": "A"
+  },
+  {
+    "id": 182,
+    "content": "Biến đổi quan hệ hôn nhân ở Việt Nam hiện nay là gì?",
+    "options": ["A. Lỏng lẻo", "B. Tăng ly hôn", "C. Ngoại tình", "D. Cả A, B, C"],
+    "correct_answer": "D"
+  },
+  {
+    "id": 183,
+    "content": "Trong gia đình truyền thống Việt Nam, người chồng có vai trò gì?",
+    "options": ["A. Trụ cột", "B. Bình đẳng", "C. Phụ thuộc", "D. Không quan trọng"],
+    "correct_answer": "A"
+  },
+  {
+    "id": 184,
+    "content": "Mô hình chủ gia đình ở Việt Nam hiện nay là gì?",
+    "options": ["A. Đàn ông làm chủ", "B. Phụ nữ làm chủ", "C. Vợ chồng cùng làm chủ", "D. Cả A, B, C"],
+    "correct_answer": "D"
+  },
+  {
+    "id": 185,
+    "content": "Thách thức lớn nhất của gia đình Việt Nam là gì?",
+    "options": ["A. Mâu thuẫn thế hệ", "B. Kinh tế", "C. Văn hóa", "D. Chính trị"],
+    "correct_answer": "A"
+  },
+  {
+    "id": 186,
+    "content": "Phương hướng thứ nhất xây dựng gia đình Việt Nam là gì?",
+    "options": [
+      "A. Tăng cường lãnh đạo Đảng",
+      "B. Phát triển kinh tế",
+      "C. Kế thừa truyền thống",
+      "D. Xây dựng gia đình văn hóa"
+    ],
+    "correct_answer": "A"
+  },
+  {
+    "id": 187,
+    "content": "Phương hướng thứ hai là gì?",
+    "options": [
+      "A. Tăng cường lãnh đạo Đảng",
+      "B. Đẩy mạnh phát triển kinh tế - xã hội",
+      "C. Kế thừa truyền thống",
+      "D. Xây dựng gia đình văn hóa"
+    ],
+    "correct_answer": "B"
+  },
+  {
+    "id": 188,
+    "content": "Phương hướng thứ ba là gì?",
+    "options": [
+      "A. Tăng cường lãnh đạo Đảng",
+      "B. Phát triển kinh tế",
+      "C. Kế thừa giá trị truyền thống và tiếp thu tiến bộ",
+      "D. Xây dựng gia đình văn hóa"
+    ],
+    "correct_answer": "C"
+  },
+  {
+    "id": 189,
+    "content": "Phương hướng thứ tư là gì?",
+    "options": [
+      "A. Tăng cường lãnh đạo Đảng",
+      "B. Phát triển kinh tế",
+      "C. Kế thừa truyền thống",
+      "D. Tiếp tục phát triển phong trào gia đình văn hóa"
+    ],
+    "correct_answer": "D"
+  },
+  {
+    "id": 190,
+    "content": "Gia đình văn hóa là gia đình như thế nào?",
+    "options": [
+      "A. Ấm no, hòa thuận, tiến bộ, khỏe mạnh, hạnh phúc",
+      "B. Thực hiện tốt nghĩa vụ công dân",
+      "C. Kế hoạch hóa gia đình",
+      "D. Cả A, B, C"
+    ],
+    "correct_answer": "D"
+  },
+  {
+    "id": 191,
+    "content": "Phong trào gia đình văn hóa bắt đầu từ địa phương nào?",
+    "options": ["A. Hà Nội", "B. Hưng Yên", "C. TP. HCM", "D. Đà Nẵng"],
+    "correct_answer": "B"
+  },
+  {
+    "id": 192,
+    "content": "Xây dựng gia đình văn hóa cần tránh xu hướng gì?",
+    "options": ["A. Chạy theo thành tích", "B. Thực chất", "C. Dân chủ", "D. Công bằng"],
+    "correct_answer": "A"
+  },
+  {
+    "id": 193,
+    "content": "Tài liệu tham khảo chính cho chương là gì?",
+    "options": ["A. Văn kiện Đảng", "B. Luật Hôn nhân Gia đình", "C. Chiến lược phát triển gia đình", "D. Cả A, B, C"],
+    "correct_answer": "D"
+  },
+  {
+    "id": 194,
+    "content": "Luật Hôn nhân và Gia đình ban hành năm nào?",
+    "options": ["A. 2012", "B. 2014", "C. 2016", "D. 2011"],
+    "correct_answer": "B"
+  },
+  {
+    "id": 195,
+    "content": "Chiến lược phát triển gia đình đến năm nào?",
+    "options": ["A. 2020", "B. 2030", "C. Cả A, B", "D. 2040"],
+    "correct_answer": "C"
+  },
+  {
+    "id": 196,
+    "content": "Sách 'Gia đình học' của ai?",
+    "options": ["A. Đặng Cảnh Khanh, Lê Thị Quý", "B. Lê Ngọc Văn", "C. Đảng Cộng sản", "D. Quốc hội"],
+    "correct_answer": "A"
+  },
+  {
+    "id": 197,
+    "content": "Sách 'Gia đình và biến đổi gia đình ở Việt Nam' của ai?",
+    "options": ["A. Đặng Cảnh Khanh", "B. Lê Thị Quý", "C. Lê Ngọc Văn", "D. Hồ Chí Minh"],
+    "correct_answer": "C"
+  },
+  {
+    "id": 198,
+    "content": "Câu hỏi ôn tập đầu tiên là gì?",
+    "options": [
+      "A. Phân tích vị trí, chức năng gia đình",
+      "B. Cơ sở gia đình trong thời kỳ quá độ",
+      "C. Biến đổi gia đình Việt Nam",
+      "D. Phương hướng xây dựng gia đình"
+    ],
+    "correct_answer": "A"
+  },
+  {
+    "id": 199,
+    "content": "Mục tiêu kiến thức của chương là gì?",
+    "options": [
+      "A. Nắm quan điểm Mác-Lênin, Hồ Chí Minh, Đảng về gia đình",
+      "B. Kỹ năng nghiên cứu",
+      "C. Thái độ hành vi đúng đắn",
+      "D. Cả A, B, C"
+    ],
+    "correct_answer": "A"
+  },
+  {
+    "id": 200,
+    "content": "Gia đình là cộng đồng đặc biệt quyết định gì?",
+    "options": ["A. Tồn tại xã hội", "B. Phát triển xã hội", "C. Cả A, B", "D. Kinh tế xã hội"],
+    "correct_answer": "C"
+  }
+]
